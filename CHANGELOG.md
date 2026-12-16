@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-24)
+## Unreleased (2026-12-16)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`1f9c0a3`](https://github.com/stdlib-js/stdlib/commit/1f9c0a33d75efb7c6e6f0ecd5af18bc41a62c660) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/stdev` [(#17531)](https://github.com/stdlib-js/stdlib/pull/17531) _(by Razeen Shaheed)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
 -   [`706d998`](https://github.com/stdlib-js/stdlib/commit/706d99816de046d6f7def762c98a8061b830c1b4) - **test:** migrate `stats/base/dists/uniform/stdev` to ULP-based assertions [(#15338)](https://github.com/stdlib-js/stdlib/pull/15338) _(by Athan Reines)_
 -   [`f9dbbfa`](https://github.com/stdlib-js/stdlib/commit/f9dbbfaf48e1830f1c9fb685856eac2edba3fac6) - **docs:** fix C examples [(#11138)](https://github.com/stdlib-js/stdlib/pull/11138) _(by anee3, Athan Reines)_
@@ -27,10 +28,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   anee3
 
 </section>
